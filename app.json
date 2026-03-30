@@ -1,0 +1,8 @@
+{
+  "name": "CalcusApp",
+  "displayName": "Calcus",
+  "react-native-google-signin": {
+    "scopes": [],
+    "webClientId": ""
+  }
+}
